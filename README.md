@@ -54,3 +54,23 @@ Markets evaluated:
 - **Australia** ranks second in revenue (**$2,532,003**) and gross profit (**$1,057,045**) with a **49.16%** marketing ROI.
 - **Canada** records the lowest revenue (**$710,205**) yet achieves the highest gross margin (**44.76%**), reflecting strong unit-level operational efficiency.
 - **United Kingdom**, **Germany**, **France**, and **Canada** show lower marketing ROI (**17.43%–22.05%**), as campaign expenditure across markets is relatively similar while revenue scale differs substantially.
+
+## 💡 Business Insights & Potential Business Decisions
+
+- **Scale Marketing Spend in High-ROI Markets:** Prioritise incremental campaign investment in the **United States** (and selectively in **Australia**), where marketing efficiency is highest and incremental profit potential is strongest.
+- **Audit Campaign Efficiency in Lower-ROI Markets:** Review marketing spend effectiveness and cost structures across **United Kingdom, Germany, France, and Canada** before expanding budgets, as higher spend without proportional revenue growth compresses ROI.
+- **Pair Operational Margin with Marketing ROI:** Evaluate both gross margin and campaign ROI together when allocating budget, since healthy unit margins alone do not guarantee strong marketing return if acquisition costs are high.
+
+## 🛠️ Tools
+
+- SQL (PostgreSQL)
+- Excel
+
+## 📌 Demonstrated Skill
+
+- Relational data modeling and joins
+- Data cleaning, null handling, and type casting
+- Financial KPI calculation (gross margin and ROI)
+- Quality Assurance (QA) and data validation
+- Executive reporting (C→F→I)
+- Data-driven decision support
