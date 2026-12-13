@@ -1,5 +1,5 @@
 # adventureworks-sql-financial-performance
-**AdventureWorks 2017 Financial & Marketing Performance Analysis**
+**AdventureWorks Financial & Marketing Performance Analysis**
 
 [![SQL](https://img.shields.io/badge/SQL-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)]()
 [![Executive Report](https://img.shields.io/badge/Framework-C%E2%86%92F%E2%86%92I-0A66C2?style=flat-square)]()
