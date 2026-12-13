@@ -1,6 +1,10 @@
 # adventureworks-sql-financial-performance
 **AdventureWorks 2017 Financial & Marketing Performance Analysis**
 
+[![SQL](https://img.shields.io/badge/SQL-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)]()
+[![Executive Report](https://img.shields.io/badge/Framework-C%E2%86%92F%E2%86%92I-0A66C2?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)]()
+
 This repository contains an end-to-end SQL financial analysis evaluating revenue, direct costs, gross margin, and marketing return on investment (ROI) across six international markets (United States, Australia, United Kingdom, Germany, France, and Canada).
 
 The project integrates order-line transactions, product catalogs, territory mappings, and campaign expenditure to identify profit drivers, evaluate marketing efficiency, and guide budget allocation decisions for leadership.
