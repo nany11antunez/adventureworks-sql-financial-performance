@@ -10,3 +10,4 @@ The project integrates order-line transactions, product catalogs, territory mapp
 All project deliverables, SQL scripts, and documentation are available directly in this repository:
 
 * **`adventureworks_sql_financial_performance_technical_report.pdf`** → Step-by-step technical documentation covering relational schema exploration, data cleaning, KPI views creation, query screenshots, and Quality Assurance (QA) validation checks.
+* **`adventureworks_executive_dashboard.pdf`** → Executive summary dashboard presenting country-level financial KPIs, the **Context → Finding → Implication (C→F→I)** strategic breakdown, and analytical reflections on margin, ROI, and campaign budget scaling.
